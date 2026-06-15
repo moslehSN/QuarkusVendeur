@@ -1,0 +1,16 @@
+services:
+  frontend:
+    platform: linux/amd64
+    build: ./techstore-front
+    ports:
+      - "5173:80" 
+    depends_on:
+      - backend
+
+  backend:
+    platform: linux/amd64
+    build: ./ia-vendeur
+    ports:
+      - "8081:8080"
+    environment:
+      - QUARKUS_LANGCHAIN4J_OLLAMA_BASE_URL=http://host.docker.internal:11434

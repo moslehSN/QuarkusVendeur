@@ -1,0 +1,550 @@
+[
+  {
+    "nom_produit": "iPhone 15",
+    "reference_sku": "APP-IPH15-128",
+    "categorie": "Smartphones",
+    "facturation": {
+      "prix_unitaire_ht": 807.50,
+      "taux_tva_pourcentage": 20.0,
+      "eco_participation_ttc": 0.02
+    },
+    "avant_vente": {
+      "pitch": "Le smartphone de référence d'Apple, conçu pour l'élégance et la performance au quotidien. Fini l'encoche, place à la Dynamic Island !",
+      "specs": ["Puce A16 Bionic ultra-rapide", "Capteur principal 48 MP avec zoom optique x2", "Écran Super Retina XDR 6,1 pouces", "Nouveau port USB-C universel"],
+      "arguments_cles": ["Design en aluminium aérospatial ultra-résistant", "Qualité photo exceptionnelle même en basse lumière", "Écosystème Apple fluide et sécurisé"],
+      "accessoires_recommandes": ["Coque transparente MagSafe", "Écouteurs AirPods Pro 2", "Adaptateur secteur USB-C 20W"],
+      "prix": 969,
+      "stock": 15,
+      "cible": "Utilisateurs exigeants et créateurs de contenu grand public."
+    },
+    "sav": {
+      "garantie_legale": "2 ans",
+      "delai_retractation": "14 jours",
+      "pannes_frequentes": ["Écran brisé", "Usure prématurée de la batterie", "Problème connecteur USB-C"],
+      "action_sav_recommandee": "Vérification garantie via numéro de série, puis redirection centre agréé Apple.",
+      "pieces_detachees_disponibilite": "7 ans",
+      "indice_reparabilite": "7.5/10",
+      "modalites_retour": "Dépôt en Apple Store ou envoi postal (UPS)",
+      "appareil_de_pret": "Oui (selon stock en boutique)",
+      "delai_reparation_moyen": "5 à 7 jours ouvrés",
+      "exclusions_garantie": "Oxydation (capteurs LCI rouges), casse accidentelle, ouverture par un tiers non agréé",
+      "forfait_reparation_hors_garantie": "Devis Apple (Ex: Écran ~339€, Batterie ~109€)",
+      "niveau_intervention_requis": "Niveau 1 (Logiciel) -> Niveau 2 (Matériel Apple)",
+      "outil_diagnostic_recommande": "Apple Support App (Diagnostic à distance)",
+      "niveau_fiabilite": "Élevé (9/10)"
+    },
+    "support": {
+      "codes_erreur_frequents": [
+        "Faux contact port USB-C",
+        "Écran figé / brisé",
+        "Usure prématurée batterie"
+      ],
+      "outil_diagnostic": "Application 'Assistance Apple' (test à distance des composants).",
+      "procedure_secours": "Redémarrage forcé : Appui bref sur Volume +, puis Volume -, puis maintenir le bouton latéral jusqu'à l'apparition de la pomme.",
+      "resolution_pannes": [
+        {
+          "type_panne": "Problème de charge ou faux contact",
+          "action_immediate": "Vérifier la présence de peluches/poussières dans le port USB-C. Tester avec un autre câble certifié MFi."
+        },
+        {
+          "type_panne": "Écran totalement figé",
+          "action_immediate": "Appliquer la procédure de redémarrage de secours."
+        }
+      ]
+    }  
+  },
+  {
+    "nom_produit": "iPhone 17",
+    "reference_sku": "APP-IPH17-256",
+    "categorie": "Smartphones",
+    "facturation": {
+      "prix_unitaire_ht": 958.33,
+      "taux_tva_pourcentage": 20.0,
+      "eco_participation_ttc": 0.02
+    },
+    "avant_vente": {
+      "pitch": "Le futur de la mobilité est là. Un design 100% sans bordure, une intelligence artificielle omniprésente et une autonomie repensée.",
+      "specs": ["Puce A19 Pro gravée en 2nm", "Caméra holographique 100 MP", "Batterie au graphène révolutionnaire", "Écran ProMotion 144Hz sans encoche"],
+      "arguments_cles": ["Recharge complète en moins de 15 minutes", "Traduction universelle en temps réel sans réseau", "Robustesse extrême avec le nouveau verre Ceramic Shield 2.0"],
+      "accessoires_recommandes": ["Chargeur sans fil ultra-rapide 50W", "Casque Apple Vision Lite"],
+      "prix": 1199,
+      "stock": 0,
+      "cible": "Early adopters, technophiles et professionnels de l'image."
+    },
+    "sav": {
+      "garantie_legale": "2 ans",
+      "delai_retractation": "14 jours",
+      "pannes_frequentes": ["Bugs logiciels (modèle récent)", "Problème module photo", "Surchauffe"],
+      "action_sav_recommandee": "Vérification de mise à jour iOS requise avant toute prise en charge physique.",
+      "pieces_detachees_disponibilite": "7 ans",
+      "indice_reparabilite": "8.0/10",
+      "modalites_retour": "Dépôt en Apple Store ou envoi postal (UPS)",
+      "appareil_de_pret": "Oui (selon stock en boutique)",
+      "delai_reparation_moyen": "5 à 7 jours ouvrés",
+      "exclusions_garantie": "Oxydation, modifications matérielles, dommages cosmétiques",
+      "forfait_reparation_hors_garantie": "Devis Apple (Tarifs premium à prévoir)",
+      "niveau_intervention_requis": "Niveau 2 (Expert iOS)",
+      "outil_diagnostic_recommande": "Diagnostic interne Apple (AST 2)",
+      "niveau_fiabilite": "À déterminer (Modèle futur)"
+    },
+    "support": {
+      "codes_erreur_frequents": [
+        "Surchauffe système",
+        "Module caméra figé",
+        "Bugs IA / Déconnexion Cloud"
+      ],
+      "outil_diagnostic": "Outil interne AST 2 (nécessite une prise en main par un centre agréé Apple).",
+      "procedure_secours": "Forcer l'arrêt de l'application en cours ou vérifier les mises à jour critiques d'iOS.",
+      "resolution_pannes": [
+        {
+          "type_panne": "Fonctionnalités IA indisponibles",
+          "action_immediate": "Vérifier la connexion réseau et l'état des serveurs Apple Cloud. Redémarrer l'appareil."
+        },
+        {
+          "type_panne": "Module caméra holographique qui fige",
+          "action_immediate": "Forcer la fermeture de l'application Appareil Photo. Si persistant, réinitialiser tous les réglages."
+        }
+      ]
+    }
+  },
+  {
+    "nom_produit": "Samsung Galaxy S24",
+    "reference_sku": "SAM-S24-128",
+    "categorie": "Smartphones",
+    "facturation": {
+      "prix_unitaire_ht": 749.16,
+      "taux_tva_pourcentage": 20.0,
+      "eco_participation_ttc": 0.02
+    },
+    "avant_vente": {
+      "pitch": "L'ère de l'Intelligence Artificielle mobile est arrivée. Le Galaxy S24 simplifie votre vie grâce à Galaxy AI.",
+      "specs": ["Processeur Snapdragon 8 Gen 3", "Écran AMOLED 120Hz de 6,2 pouces ultra-lumineux", "Triple capteur photo 50 MP", "Fonctionnalités Galaxy AI embarquées"],
+      "arguments_cles": ["Entourer pour chercher : trouvez n'importe quelle info d'un simple geste", "Retouche photo générative bluffante", "Design compact et prise en main parfaite"],
+      "accessoires_recommandes": ["Coque en silicone officielle", "Écouteurs Galaxy Buds FE", "Galaxy SmartTag 2"],
+      "prix": 899,
+      "stock": 22,
+      "cible": "Amateurs d'Android, personnes cherchant un téléphone compact et surpuissant."
+    },
+    "sav": {
+      "garantie_legale": "2 ans",
+      "delai_retractation": "14 jours",
+      "pannes_frequentes": ["Écran vert/lignes", "Problème de charge rapide", "Dysfonctionnement IA (Galaxy AI)"],
+      "action_sav_recommandee": "Diagnostic à distance via l'application Samsung Members avant réparation.",
+      "pieces_detachees_disponibilite": "7 ans",
+      "indice_reparabilite": "8.5/10",
+      "modalites_retour": "Envoi postal (Chronopost) ou centre agréé (ex: Point Service Mobiles)",
+      "appareil_de_pret": "Non garanti (dépend du centre de réparation)",
+      "delai_reparation_moyen": "7 à 10 jours ouvrés",
+      "exclusions_garantie": "Écran fissuré par l'utilisateur, firmware rooté/modifié (Knox déclenché)",
+      "forfait_reparation_hors_garantie": "Devis Samsung (Ex: Écran ~250€)",
+      "niveau_intervention_requis": "Niveau 1 -> Niveau 2",
+      "outil_diagnostic_recommande": "Samsung Members App",
+      "niveau_fiabilite": "Très bon (8.5/10)"
+    },
+    "support": {
+      "codes_erreur_frequents": [
+        "Lignes vertes sur l'écran",
+        "Charge rapide défectueuse",
+        "Plantage processus Galaxy AI"
+      ],
+      "outil_diagnostic": "Application 'Samsung Members' > Rubrique Diagnostic (Test matériel interactif).",
+      "procedure_secours": "Démarrage en Mode Sécurisé (Maintenir Power, puis appui long sur l'icône 'Éteindre' à l'écran).",
+      "resolution_pannes": [
+        {
+          "type_panne": "Dysfonctionnement de Galaxy AI",
+          "action_immediate": "Aller dans Paramètres > Applications > 'Samsung Cloud' et vider le cache."
+        },
+        {
+          "type_panne": "Charge trop lente",
+          "action_immediate": "Vérifier que l'option 'Charge rapide' est bien activée dans la section Batterie de la maintenance de l'appareil."
+        },
+        {
+          "type_panne": "Problème d'affichage (lignes ou teintes)",
+          "action_immediate": "Lancer le Mode Sécurisé. Si le problème disparaît, une application tierce est en cause."
+        }
+      ]
+    }
+  },
+  {
+    "nom_produit": "Samsung Galaxy S26 Ultra",
+    "reference_sku": "SAM-S26U-512",
+    "categorie": "Smartphones",
+    "facturation": {
+      "prix_unitaire_ht": 1208.33,
+      "taux_tva_pourcentage": 20.0,
+      "eco_participation_ttc": 0.02
+    },
+    "avant_vente": {
+      "pitch": "Le monstre de puissance ultime. Il repousse les limites de la photographie mobile et de la productivité avec son stylet S-Pen de nouvelle génération.",
+      "specs": ["Zoom optique spatial x20 sans perte", "Écran plat 6,8 pouces avec traitement anti-reflet absolu", "Châssis en alliage de titane grade aérospatial", "Batterie très haute densité"],
+      "arguments_cles": ["Le meilleur appareil photo du marché pour les concerts et la nature", "Stylet S-Pen inclus pour la prise de notes instantanée", "Un véritable PC de poche avec le mode Samsung DeX"],
+      "accessoires_recommandes": ["Chargeur ultra-rapide 65W", "Montre connectée Galaxy Watch 7 Pro"],
+      "prix": 1499,
+      "stock": 0,
+      "cible": "Professionnels, photographes amateurs avertis et power-users."
+    },
+    "sav": {
+      "garantie_legale": "2 ans",
+      "delai_retractation": "14 jours",
+      "pannes_frequentes": ["Stylet S-Pen bloqué", "Protection d'écran d'usine qui se décolle", "Module caméra endommagé"],
+      "action_sav_recommandee": "Échange standard possible si signalement de panne au déballage (DOA).",
+      "pieces_detachees_disponibilite": "7 ans minimum",
+      "indice_reparabilite": "8.5/10",
+      "modalites_retour": "Envoi sécurisé avec assurance valeur déclarée",
+      "appareil_de_pret": "Oui (Service Premium Samsung)",
+      "delai_reparation_moyen": "5 à 7 jours ouvrés (Priorité Premium)",
+      "exclusions_garantie": "Chocs physiques évidents sur le châssis en titane, altération Knox",
+      "forfait_reparation_hors_garantie": "Devis onéreux (Produit Ultra premium)",
+      "niveau_intervention_requis": "Niveau 3 (Technicien certifié Samsung Ultra)",
+      "outil_diagnostic_recommande": "Smart Tutor (Prise en main à distance)",
+      "niveau_fiabilite": "À déterminer (Modèle futur)"
+    },
+    "support": {
+      "codes_erreur_frequents": [
+        "S-Pen non détecté",
+        "Traitement anti-reflet altéré",
+        "Module photo endommagé"
+      ],
+      "outil_diagnostic": "Application 'Smart Tutor' pour générer un code de prise en main à distance par un expert Samsung.",
+      "procedure_secours": "Réinitialisation des paramètres réseau et du module Bluetooth.",
+      "resolution_pannes": [
+        {
+          "type_panne": "S-Pen non détecté ou déconnecté",
+          "action_immediate": "Insérer le stylet dans son logement, aller dans Paramètres avancés > S-Pen > Réinitialiser le S-Pen."
+        },
+        {
+          "type_panne": "Taches ou reflets anormaux sur l'écran",
+          "action_immediate": "Nettoyer uniquement avec un chiffon microfibre sec ou très légèrement humide. Interdire tout produit vitre (détruit le traitement anti-reflet)."
+        }
+      ]
+    }
+  },
+  {
+    "nom_produit": "MacBook Air M3",
+    "reference_sku": "APP-MBA-M3-256",
+    "categorie": "Informatique & Travail",
+    "facturation": {
+      "prix_unitaire_ht": 1082.50,
+      "taux_tva_pourcentage": 20.0,
+      "eco_participation_ttc": 0.40
+    },
+    "avant_vente": {
+      "pitch": "L'ordinateur portable le plus fin, léger et populaire au monde. Sa puce M3 accomplit toutes les tâches bureautiques dans un silence total.",
+      "specs": ["Puce Apple M3 ultra-efficiente", "Jusqu'à 18 heures d'autonomie", "Écran Liquid Retina 13,6 pouces lumineux", "Conception totalement sans ventilateur (Fanless)"],
+      "arguments_cles": ["Zéro bruit, même lors des tâches lourdes", "Autonomie monstrueuse : laissez le chargeur à la maison", "Design ultra-fin en aluminium recyclé"],
+      "accessoires_recommandes": ["Housse de protection en cuir", "Souris Magic Mouse", "Hub USB-C multiports"],
+      "prix": 1299,
+      "stock": 8,
+      "cible": "Étudiants, travailleurs nomades et grand public bureautique."
+    },
+    "sav": {
+      "garantie_legale": "2 ans",
+      "delai_retractation": "14 jours",
+      "pannes_frequentes": ["Touches clavier bloquées", "Surchauffe (modèle sans ventilateur)", "Écran noir à la sortie de veille"],
+      "action_sav_recommandee": "Proposer réinitialisation SMC/NVRAM avant envoi en réparation.",
+      "pieces_detachees_disponibilite": "5 ans (minimum après arrêt de commercialisation)",
+      "indice_reparabilite": "6.5/10 (Composants soudés)",
+      "modalites_retour": "Dépôt Apple Store ou transporteur spécialisé",
+      "appareil_de_pret": "Non (sauf contrat pro spécifique)",
+      "delai_reparation_moyen": "10 à 15 jours",
+      "exclusions_garantie": "Renversement de liquide, dommages sur la dalle LCD",
+      "forfait_reparation_hors_garantie": "Très élevé (Changement de carte mère complet si panne interne)",
+      "niveau_intervention_requis": "Niveau 2 (macOS) -> Niveau 3 (Matériel)",
+      "outil_diagnostic_recommande": "Apple Diagnostics (Touche D au démarrage)",
+      "niveau_fiabilite": "Très bon (9/10)"
+    },
+    "support": {
+      "codes_erreur_frequents": [
+        "Écran noir / Pas de démarrage",
+        "Surchauffe (Fanless)",
+        "Touches clavier bloquées"
+      ],
+      "outil_diagnostic": "Apple Diagnostics : Maintenir la touche 'D' enfoncée au démarrage de l'ordinateur.",
+      "procedure_secours": "Démarrage sans extensions (Maintenir la touche Maj enfoncée au démarrage).",
+      "resolution_pannes": [
+        {
+          "type_panne": "Surchauffe ponctuelle",
+          "action_immediate": "Ouvrir l'utilitaire 'Moniteur d'activité', trier par '% processeur' et forcer à quitter les tâches bloquées."
+        },
+        {
+          "type_panne": "Touches du clavier qui ne répondent plus",
+          "action_immediate": "Utiliser une bombe à air sec en inclinant le Mac à 75 degrés pour chasser les miettes ou poussières sous le mécanisme."
+        },
+        {
+          "type_panne": "L'ordinateur ne s'allume pas",
+          "action_immediate": "Vérifier le câble MagSafe (voyant orange/vert). Effectuer un cycle d'alimentation complet en maintenant le bouton Touch ID pendant 10 secondes."
+        }
+      ]
+    }
+  },
+  {
+    "nom_produit": "PC Gamer ASUS",
+    "reference_sku": "ASU-ROG-PCG-1TB",
+    "categorie": "Informatique & Travail",
+    "facturation": {
+      "prix_unitaire_ht": 1458.33,
+      "taux_tva_pourcentage": 20.0,
+      "eco_participation_ttc": 0.80
+    },
+    "avant_vente": {
+      "pitch": "Une véritable machine de guerre compétitive. Conçue pour faire tourner les derniers jeux AAA en qualité Ultra, la réalité virtuelle et le streaming sans sourciller.",
+      "specs": ["Carte graphique NVIDIA RTX 4080 16Go", "Processeur Intel Core i9 de 14ème génération", "32 Go de RAM DDR5 haute fréquence", "Stockage SSD NVMe 1 To Gen 4"],
+      "arguments_cles": ["Jouez en 4K à plus de 120 images par seconde", "Refroidissement liquide (Watercooling) pour des performances stables", "Éclairage RGB entièrement personnalisable via Aura Sync"],
+      "accessoires_recommandes": ["Écran Gamer ASUS TUF 165Hz", "Clavier mécanique ROG", "Souris gaming haute précision"],
+      "prix": 2499,
+      "stock": 3,
+      "cible": "Hardcore Gamers, streamers et créateurs de contenu 3D."
+    },
+    "sav": {
+      "garantie_legale": "2 ans",
+      "delai_retractation": "14 jours",
+      "pannes_frequentes": ["Coil whine (bruit carte graphique)", "Ventilateur bruyant ou défectueux", "BSOD (Écran bleu) lié aux pilotes"],
+      "action_sav_recommandee": "Vérification des mises à jour pilotes/BIOS via MyASUS. Retour SAV si panne matérielle avérée.",
+      "pieces_detachees_disponibilite": "3 à 5 ans",
+      "indice_reparabilite": "8.0/10 (Accès facile RAM/SSD)",
+      "modalites_retour": "Envoi postal (étiquette prépayée RMA ASUS)",
+      "appareil_de_pret": "Non",
+      "delai_reparation_moyen": "14 à 21 jours",
+      "exclusions_garantie": "Overclocking abusif, dommages thermiques par obstruction des aérations, pâte thermique mal remplacée par l'utilisateur",
+      "forfait_reparation_hors_garantie": "Devis variable (Ex: Remplacement GPU très coûteux)",
+      "niveau_intervention_requis": "Niveau 2 (Hardware PC)",
+      "outil_diagnostic_recommande": "MyASUS App / Windows Memory Diagnostic",
+      "niveau_fiabilite": "Moyen (7/10 - Dépendant des composants)"
+    },
+    "support": {
+      "codes_erreur_frequents": [
+        "BSOD (Écran bleu Windows)",
+        "Coil Whine (Bruit électrique GPU)",
+        "Ventilateur défectueux"
+      ],
+      "outil_diagnostic": "Application 'MyASUS' > Diagnostic Système (Analyse ventilateurs, batterie, stockage).",
+      "procedure_secours": "Outil 'Windows Memory Diagnostic' ou démarrage sur le BIOS (touche F2 ou Suppr).",
+      "resolution_pannes": [
+        {
+          "type_panne": "Écran bleu (BSOD)",
+          "action_immediate": "Noter le code d'erreur exact. Vérifier et installer les dernières mises à jour de la carte graphique via NVIDIA GeForce Experience."
+        },
+        {
+          "type_panne": "Bruit électrique aigu (Coil Whine)",
+          "action_immediate": "Informer le client que ce phénomène est souvent normal sur les composants haute puissance. Tenter une mise à jour du BIOS via MyASUS pour optimiser les tensions."
+        }
+      ]
+    }
+  },
+  {
+    "nom_produit": "Box Wi-Fi Orange (Livebox)",
+    "reference_sku": "ORA-LIVEBOX-V6",
+    "categorie": "Informatique & Travail",
+    "facturation": {
+      "prix_unitaire_ht": 0.00,
+      "taux_tva_pourcentage": 20.0,
+      "eco_participation_ttc": 0.00
+    },
+    "avant_vente": {
+      "pitch": "Le cœur de votre connexion Fibre à la maison. La nouvelle Livebox offre une stabilité et une portée Wi-Fi exceptionnelles pour connecter tous vos appareils.",
+      "specs": ["Technologie Wi-Fi 6E tribande", "Débit Fibre jusqu'à 2 Gbit/s partagés", "Installation Plug & Play avec écran tactile", "Fonctionnalité Wi-Fi intelligent"],
+      "arguments_cles": ["Finies les coupures pendant vos réunions en télétravail", "Couverture optimale même à travers les murs épais", "Contrôle parental intégré facile à configurer"],
+      "accessoires_recommandes": ["Répéteur Wi-Fi 6 Orange", "Câbles Ethernet Cat 6A"],
+      "prix": 3,
+      "stock": 50,
+      "cible": "Tous les foyers, familles nombreuses et télétravailleurs."
+    },
+    "sav": {
+      "garantie_legale": "Couvert par l'abonnement FAI",
+      "delai_retractation": "14 jours (sur la souscription)",
+      "pannes_frequentes": ["Perte de synchronisation fibre", "Alimentation grillée suite à un orage", "Bouton d'appairage bloqué"],
+      "action_sav_recommandee": "Diagnostic ligne requis. Fournir un code d'échange en boutique si box HS.",
+      "pieces_detachees_disponibilite": "Non applicable (Échange complet)",
+      "indice_reparabilite": "Non applicable (Propriété de l'opérateur)",
+      "modalites_retour": "Échange en boutique Orange ou Point Relais",
+      "appareil_de_pret": "Clé 4G de prêt (Domino) avec 200 Go",
+      "delai_reparation_moyen": "Immédiat (Échange standard en boutique)",
+      "exclusions_garantie": "Non-restitution du matériel, détérioration volontaire",
+      "forfait_reparation_hors_garantie": "Pénalité de non-restitution (env. 100-300€ selon modèle)",
+      "niveau_intervention_requis": "Niveau 1 (Test de ligne)",
+      "outil_diagnostic_recommande": "Application Ma Livebox / Interface 192.168.1.1",
+      "niveau_fiabilite": "Bon (8/10)"
+    },
+    "support": {
+      "codes_erreur_frequents": [
+        "Perte de synchronisation optique (Voyant rouge)",
+        "Alimentation grillée",
+        "Débit Wi-Fi instable"
+      ],
+      "outil_diagnostic": "Application mobile 'Ma Livebox' ou interface web réseau via http://192.168.1.1",
+      "procedure_secours": "Restauration d'usine : Utiliser un trombone pour maintenir le bouton 'Reset' enfoncé pendant 10 secondes.",
+      "resolution_pannes": [
+        {
+          "type_panne": "Voyant Internet clignote en rouge",
+          "action_immediate": "Vérifier que la jarretière optique (câble très fin) est bien enfoncée à fond et que l'embout vert n'est pas endommagé."
+        },
+        {
+          "type_panne": "Débit Wi-Fi instable ou lent",
+          "action_immediate": "Lancer l'outil 'Optimiser mon Wi-Fi' dans l'application Ma Livebox pour forcer la box à changer de canal réseau."
+        }
+      ]
+    }
+  },
+  {
+    "nom_produit": "PlayStation 5",
+    "reference_sku": "SONY-PS5-DISC",
+    "categorie": "Gaming & Divertissement",
+    "facturation": {
+      "prix_unitaire_ht": 458.33,
+      "taux_tva_pourcentage": 20.0,
+      "eco_participation_ttc": 0.50
+    },
+    "avant_vente": {
+      "pitch": "Plongez dans des mondes d'un réalisme saisissant. La PlayStation 5 redéfinit l'immersion avec ses temps de chargement quasi nuls et sa manette révolutionnaire.",
+      "specs": ["Disque SSD NVMe ultra-rapide personnalisé", "Résolution 4K native jusqu'à 120 fps", "Manette DualSense avec retour haptique et gâchettes adaptatives", "Audio 3D Tempest"],
+      "arguments_cles": ["Temps de chargement éliminés : jouez instantanément", "Ressentez l'impact de vos actions avec la manette DualSense", "Un catalogue exclusif de jeux grandioses (Spider-Man, God of War)"],
+      "accessoires_recommandes": ["Deuxième manette DualSense", "Casque-micro sans fil Pulse 3D", "Station de rechargement pour manettes"],
+      "prix": 549,
+      "stock": 12,
+      "cible": "Gamers console, amateurs d'aventures solos narratives et joueurs multijoueurs."
+    },
+    "sav": {
+      "garantie_legale": "2 ans",
+      "delai_retractation": "14 jours",
+      "pannes_frequentes": ["Joycon drift (manette DualSense)", "Surchauffe/Arrêt soudain", "Lecteur Blu-ray non reconnu"],
+      "action_sav_recommandee": "Prise en charge séparée pour la manette (accessoire) et la console. Dépoussiérage recommandé avant retour.",
+      "pieces_detachees_disponibilite": "Non communiquée clairement (Gestion via SAV Sony direct)",
+      "indice_reparabilite": "7.0/10",
+      "modalites_retour": "Envoi postal au centre de réparation Sony (RMA)",
+      "appareil_de_pret": "Non",
+      "delai_reparation_moyen": "15 à 20 jours ouvrés",
+      "exclusions_garantie": "Infestation d'insectes, sceau de garantie brisé, firmware piraté",
+      "forfait_reparation_hors_garantie": "Forfait fixe Sony (env. 250€ pour la console)",
+      "niveau_intervention_requis": "Niveau 1 (Dépannage base) -> Renvoi Sony",
+      "outil_diagnostic_recommande": "Mode Sans Échec PS5 (Reconstruction de la base de données)",
+      "niveau_fiabilite": "Bon (8/10)"
+    },
+    "support": {
+      "codes_erreur_frequents": [
+        "Joycon Drift (Manette)",
+        "Arrêt soudain par surchauffe",
+        "Lecteur Blu-ray non reconnu"
+      ],
+      "outil_diagnostic": "Mode Sans Échec : Console éteinte, maintenir le bouton Power appuyé jusqu'à entendre un deuxième bip (environ 7 secondes).",
+      "procedure_secours": "Option 5 du Mode Sans Échec : 'Reconstruire la base de données' (ne supprime pas les sauvegardes).",
+      "resolution_pannes": [
+        {
+          "type_panne": "Personnage qui bouge tout seul (Joycon Drift)",
+          "action_immediate": "Nettoyer la base du joystick à la bombe à air sec. Réinitialiser la manette via le petit trou à l'arrière avec un trombone."
+        },
+        {
+          "type_panne": "La console surchauffe et s'éteint",
+          "action_immediate": "Retirer les façades blanches et utiliser un aspirateur (à faible puissance) sur les trous 'attrape-poussière' prévus par Sony."
+        }
+      ]
+    }
+  },
+  {
+    "nom_produit": "Nintendo 3DS",
+    "reference_sku": "NIN-3DS-OCCASION",
+    "categorie": "Gaming & Divertissement",
+    "facturation": {
+      "prix_unitaire_ht": 125.00,
+      "taux_tva_pourcentage": 20.0,
+      "eco_participation_ttc": 0.10
+    },
+    "avant_vente": {
+      "pitch": "La console portable culte qui a marqué toute une génération. Redécouvrez la magie de la 3D sans lunettes et un catalogue de jeux de plateforme intemporels.",
+      "specs": ["Double écran dont le panneau inférieur tactile", "Écran supérieur avec effet 3D stéréoscopique réglable", "Rétrocompatibilité totale avec les jeux Nintendo DS", "Appareil photo 3D intégré"],
+      "arguments_cles": ["Jouez aux chefs-d'œuvre de Zelda et Mario en format poche", "Effet 3D bluffant qui donne vie à vos jeux", "Format clapet très robuste et facilement transportable"],
+      "accessoires_recommandes": ["Housse de transport rigide", "Chargeur secteur (souvent non inclus)", "Stylet de rechange"],
+      "prix": 150,
+      "stock": 5,
+      "cible": "Nostalgiques, collectionneurs et enfants pour un premier accès aux jeux Nintendo."
+    },
+    "sav": {
+      "garantie_legale": "Produit rétro - Hors garantie (sauf occasion reconditionnée)",
+      "delai_retractation": "14 jours",
+      "pannes_frequentes": ["Charnière cassée", "Batterie gonflée", "Écran tactile rayé/désensibilisé"],
+      "action_sav_recommandee": "Généralement facturation d'un forfait réparation hors garantie. Ne pas promettre de gratuité.",
+      "pieces_detachees_disponibilite": "Obsolète (Stocks restants ou marché gris)",
+      "indice_reparabilite": "4/10 (Difficile à démonter, nappes fragiles)",
+      "modalites_retour": "Envoi postal (SAV Nintendo ou réparateur tiers)",
+      "appareil_de_pret": "Non",
+      "delai_reparation_moyen": "3 à 4 semaines",
+      "exclusions_garantie": "Généralement plus sous garantie. Custom firmware (Luma3DS).",
+      "forfait_reparation_hors_garantie": "Sur devis uniquement (Pièces rares)",
+      "niveau_intervention_requis": "Niveau 3 (Microsoudure et démontage complexe)",
+      "outil_diagnostic_recommande": "Test matériel manuel",
+      "niveau_fiabilite": "Très bon à l'époque, mais vieillissant (Usure naturelle)"
+    },
+    "support": {
+      "codes_erreur_frequents": [
+        "Écran tactile désensibilisé",
+        "Erreur lecture cartouche",
+        "Batterie gonflée"
+      ],
+      "outil_diagnostic": "Menu Paramètres de la console > Autres paramètres > Calibrage (Écran, Micro, Caméra 3D).",
+      "procedure_secours": "Retirer la batterie manuellement en dévissant le capot arrière, attendre 30 secondes, puis la replacer.",
+      "resolution_pannes": [
+        {
+          "type_panne": "L'écran tactile répond mal au stylet",
+          "action_immediate": "Effectuer un recalibrage complet via les paramètres. Si un protège-écran est posé, essayer de le retirer."
+        },
+        {
+          "type_panne": "La console ne lit plus les jeux",
+          "action_immediate": "Nettoyer délicatement les contacts dorés de la cartouche avec un coton-tige très légèrement imbibé d'alcool isopropylique. Ne pas souffler dedans (humidité)."
+        }
+      ]
+    }
+  },
+  {
+    "nom_produit": "Samsung TV",
+    "reference_sku": "SAM-TV-QLED-55",
+    "categorie": "Gaming & Divertissement",
+    "facturation": {
+      "prix_unitaire_ht": 665.83,
+      "taux_tva_pourcentage": 20.0,
+      "eco_participation_ttc": 4.00
+    },
+    "avant_vente": {
+      "pitch": "Transformez votre salon en véritable salle de cinéma. Cette télévision QLED offre un milliard de nuances de couleurs pour une image éclatante.",
+      "specs": ["Dalle QLED 4K UHD de 65 pouces", "Processeur Quantum Lite pour l'upscaling", "Système Tizen OS avec applications intégrées (Netflix, Disney+, YouTube)", "Mode Gaming automatique à faible latence (ALLM)"],
+      "arguments_cles": ["Des contrastes profonds et des couleurs vives grâce à la technologie Quantum Dot", "Design ultra-fin sans bord pour s'intégrer parfaitement à votre décoration", "Télécommande écologique qui se recharge à la lumière du soleil"],
+      "accessoires_recommandes": ["Barre de son Samsung Q-Series", "Support mural orientable", "Câble HDMI 2.1 tressé"],
+      "prix": 899,
+      "stock": 7,
+      "cible": "Cinéphiles, familles et joueurs consoles désirant une grande diagonale."
+    },
+    "sav": {
+      "garantie_legale": "2 ans",
+      "delai_retractation": "14 jours",
+      "pannes_frequentes": ["Pixels morts", "Problème de rétroéclairage (Clouding)", "Télécommande solaire qui ne charge plus"],
+      "action_sav_recommandee": "Demander des photos du défaut (pixels/clouding) avant de valider le déplacement d'un technicien à domicile.",
+      "pieces_detachees_disponibilite": "7 ans",
+      "indice_reparabilite": "8.0/10",
+      "modalites_retour": "Intervention à domicile (pour les écrans > 43 pouces)",
+      "appareil_de_pret": "Rare (parfois géré par le revendeur final, pas la marque)",
+      "delai_reparation_moyen": "Rendez-vous sous 7 à 14 jours",
+      "exclusions_garantie": "Marquage d'écran (Burn-in) sur les modèles non garantis contre ça, chocs sur la dalle",
+      "forfait_reparation_hors_garantie": "Devis (Souvent prohibitif si changement de dalle requis)",
+      "niveau_intervention_requis": "Niveau 2 (Test image) -> Technicien sur site",
+      "outil_diagnostic_recommande": "Menu Autodiagnostic Image/Son de Tizen OS",
+      "niveau_fiabilite": "Bon (8/10)"
+    },
+    "support": {
+      "codes_erreur_frequents": [
+        "Pixels morts / Clouding",
+        "Lenteur interface Tizen OS",
+        "Télécommande solaire HS"
+      ],
+      "outil_diagnostic": "Menu principal > Paramètres > Assistance > Maintenance de l'appareil > Autodiagnostic (Image et Son).",
+      "procedure_secours": "Redémarrage électrique : Maintenir le bouton 'Power' de la télécommande enfoncé pendant 5 secondes jusqu'à ce que le logo Samsung apparaisse.",
+      "resolution_pannes": [
+        {
+          "type_panne": "Applications (Netflix, YouTube) lentes ou qui plantent",
+          "action_immediate": "Effectuer la procédure de redémarrage électrique pour vider le cache du système Tizen OS."
+        },
+        {
+          "type_panne": "La télécommande solaire ne répond plus",
+          "action_immediate": "La retourner pour exposer la cellule à la lumière ambiante pendant 1h, ou utiliser le port USB-C en bas pour une charge rapide."
+        }
+      ]
+    }
+  }
+]
